@@ -1,5 +1,5 @@
 {
- "reviewed": "2026-12-06",
+ "reviewed": "2026-12-13",
  "scriptVersion": "2026-08-20d  step/spike detection",
  "source": "auto — update-data.mjs",
  "equity": 10.97,
@@ -824,10 +824,10 @@
    0.005718
   ],
   [
-   -0.017303,
-   -0.000149,
-   0.011697,
-   0.001124
+   -0.016553,
+   0.001968,
+   0.029336,
+   0.001843
   ]
  ],
  "seriesMonths": 136,
@@ -845,52 +845,52 @@
   "liquid": "HDFC Liquid Fund - Direct Plan - Growth Option"
  },
  "seriesVols": {
-  "equity": 0.16413871526994273,
-  "debt": 0.017138153251518937,
-  "gold": 0.15274752057499494,
-  "liquid": 0.004504812732428327
+  "equity": 0.16412754429274012,
+  "debt": 0.017082208404090624,
+  "gold": 0.1528371593149435,
+  "liquid": 0.004454117357235454
  },
  "seriesAgeDays": {
-  "equity": 2,
+  "equity": 3,
   "debt": 2,
   "gold": 3,
-  "liquid": 0
+  "liquid": 3
  },
  "seriesDiagnostics": {
   "equity": {
-   "points": 3426,
+   "points": 3430,
    "months": 168,
    "first": "31-01-2013",
-   "last": "04-12-2026",
+   "last": "10-12-2026",
    "firstNav": 37.6333,
-   "lastNav": 181.0474,
+   "lastNav": 181.1857,
    "droppedMonths": 0
   },
   "debt": {
-   "points": 3363,
+   "points": 3368,
    "months": 168,
    "first": "31-01-2013",
-   "last": "04-12-2026",
+   "last": "11-12-2026",
    "firstNav": 42.8216,
-   "lastNav": 121.9948,
+   "lastNav": 122.2531,
    "droppedMonths": 0
   },
   "gold": {
-   "points": 3375,
+   "points": 3380,
    "months": 168,
    "first": "31-01-2013",
-   "last": "03-12-2026",
+   "last": "10-12-2026",
    "firstNav": 10.6127,
-   "lastNav": 38.2561,
+   "lastNav": 38.9231,
    "droppedMonths": 0
   },
   "liquid": {
-   "points": 4305,
+   "points": 4309,
    "months": 169,
    "first": "31-12-2012",
-   "last": "06-12-2026",
+   "last": "10-12-2026",
    "firstNav": 22.651,
-   "lastNav": 5656.8231,
+   "lastNav": 5660.8887,
    "droppedMonths": 1
   }
  },
